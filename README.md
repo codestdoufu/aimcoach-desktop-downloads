@@ -1,47 +1,22 @@
-# AimCoach Desktop — Windows Alpha
+# AimCoach Desktop · Windows Alpha
 
-**WINDOWS ALPHA DOWNLOAD PENDING. No Release has been published.**
+AimCoach Desktop is a local aim trainer for Windows. Practise in a 3D range, see the result and replay your recorded camera movement.
 
-This is the public repository for AimCoach Desktop binary distribution information.
-The application development source is not provided here. No Desktop download is
-currently available from this repository. A future approved release will provide
-a versioned application ZIP; GitHub source archives of this documentation are not
-the Desktop application.
+## Read before downloading
 
-AimCoach Desktop lets you practise aiming locally, review your result, and replay
-recorded camera movement. The Windows x64 candidate is a portable ZIP: extract
-it, then run AimCoach.exe. Godot, Python, an account and an internet connection
-are not required for local practice.
+Read the [AimCoach Desktop Public Alpha License](AIMCOACH-LICENSE.txt) for permitted use and redistribution terms. Godot and other third-party components retain their own licenses, with notices included in the ZIP.
 
-Choose Save practice after a run to save JSON and CSV on your computer. Saved
-practices reopens recordings for read-only Replay. The application does not
-automatically upload recordings. Website JSON import compatibility remains a
-separate acceptance check.
+## First public Windows Alpha
 
-## Candidate information
+- [GitHub prerelease](https://github.com/codestdoufu/aimcoach-desktop-downloads/releases/tag/v0.1.0-alpha.6-owner-preview)
+- [Download the Windows x64 portable ZIP](https://github.com/codestdoufu/aimcoach-desktop-downloads/releases/download/v0.1.0-alpha.6-owner-preview/AimCoach-Windows-x64-0.1.0-alpha.6-owner-preview.zip)
+- [SHA-256 checksum file](https://github.com/codestdoufu/aimcoach-desktop-downloads/releases/download/v0.1.0-alpha.6-owner-preview/SHA256SUMS.txt)
+- [Installation and troubleshooting](INSTALLATION_FAQ.md) · [Release notes](RELEASE_NOTES.md)
 
-- Version: 0.1.0-alpha.1-candidate
-- Filename: AimCoach-Windows-x64-0.1.0-alpha.1-candidate.zip
-- Size: 38,258,883 bytes
-- SHA-256: cd32254a1346174f10d8397abb47e754583794f65bdc930b8aeb0408690a6b20
-- [Installation FAQ](INSTALLATION_FAQ.md)
-- [Candidate release notes](RELEASE_NOTES.md)
-- [ZIP checksum](SHA256SUMS.txt)
+Version `0.1.0-alpha.6-owner-preview` (Windows file version `0.1.0.6`). The ZIP was built November 29, 2026 at 19:49:54 EST and published November 29, 2026 at 20:10:49 EST. It is 38,339,485 bytes. Its SHA-256 is `abdffca199ed601b07cf29d91cb74de292609ac21fa9b27006767cdf1594401b`.
 
-## Alpha limitations
+Extract the entire ZIP into a writable folder and run `AimCoach.exe`. Local training works without an account, internet connection, Godot or Python installation. Use **Save practice** to keep JSON and CSV locally, and **Saved** to view the original recording. Download the attached Windows ZIP to run AimCoach. GitHub's automatic source archives contain this repository's public distribution documents.
 
-The executable is unsigned. Engineering acceptance covered one Windows 11 Pro
-x64 computer; other Windows versions, hardware and sustained performance are
-unverified. The EXE file icon is custom, while the application titlebar retains
-the Godot icon. Features and compatibility may change. No improvement in other
-games is guaranteed.
+This is experimental, unsigned software. Standalone testing covered Windows 11 25H2 x64 on one computer. Higher display scaling, cross-monitor behavior and additional hardware have yet to be verified. The ZIP preserves the original owner-preview wording in `README-FIRST.txt` as part of the tested package.
 
-## Feedback and distribution status
-
-Use this repository's Issues for reproducible problems. Include the candidate
-version, Windows version, and steps to reproduce. Do not post personal training
-JSON/CSV, private information, or unredacted screenshots.
-
-Public binary release and application distribution/use terms remain pending.
-This repository does not grant an open-source license to AimCoach application
-code. Godot and third-party notices are retained in the candidate ZIP.
+Report reproducible issues in this repository with the app version, Windows version and steps to reproduce. Keep personal recordings and private data out of public reports.

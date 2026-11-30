@@ -1,45 +1,25 @@
 # Windows Alpha installation FAQ
-UNPUBLISHED ALPHA CANDIDATE — download pending.
 
-**Does it need installation?** Extract the entire ZIP to a writable folder and
-run AimCoach.exe. Do not run from the ZIP preview. No installer is included.
+Read the [AimCoach Desktop Public Alpha License](AIMCOACH-LICENSE.txt) before downloading the [Windows Alpha prerelease](https://github.com/codestdoufu/aimcoach-desktop-downloads/releases/tag/v0.1.0-alpha.6-owner-preview).
 
-**Do I need Godot or Python?** No. Those are development tools; the accepted EXE
-contains its runtime resources.
+**How do I start?** Extract the entire ZIP to a writable folder and run `AimCoach.exe` from that folder. The ZIP is portable and includes the runtime resources. Local practice requires no account, network connection, Godot or Python installation.
 
-**How do I save?** After completing a practice, choose Save practice on Results.
-This explicitly writes a JSON recording and CSV summary. Saved practices finds
-and reopens recordings for read-only Replay; Saved files opens their folder.
+**How do I save a practice?** On Results, choose **Save practice** to write a JSON recording and a CSV summary. **Saved** reopens your original recording read-only, and **Saved files** opens its folder. The default location is `%APPDATA%\Godot\app_userdata\AimCoach\sessions`.
 
-**Where are sessions?** The default Windows location is
-%APPDATA%\Godot\app_userdata\AimCoach\sessions. Keep copies of recordings you value.
+**How do I free the mouse?** Esc stops a running practice and releases the pointer. **Settings & controls** explains the other keys.
 
-**How do I free the mouse?** Esc stops a running practice and releases the pointer.
-Settings & controls explains navigation and Replay controls.
+**Does saving send my data anywhere?** Records stay on the computer and are never automatically uploaded by Desktop. You can separately choose to open a single-session JSON in the Web analyzer. Benchmark v6 and Tracking v9 were checked with exports from this release.
 
-**Does it need internet or upload my data?** Local practice requires no account
-or network connection. The application does not automatically upload recordings.
-Saving a file does not send it to a website. Only deliberately shared files leave
-your control; website import acceptance is a separate check.
+**Why might Windows show a publisher prompt?** The Alpha executable is unsigned. Verify that the ZIP came from the official release and that its checksum matches.
 
-**Why might Windows show an unknown-publisher warning?** This candidate is unsigned.
-No antivirus or reputation acceptance is promised. Check the file source and
-published checksum, and ask the provider if uncertain. Do not disable security
-software to install this Alpha.
+**How do I check the ZIP?** After downloading it, run this in PowerShell from the folder containing the ZIP.
 
-**How can I check the ZIP?** In PowerShell, run:
-~~~powershell
-Get-FileHash -LiteralPath ".\AimCoach-Windows-x64-0.1.0-alpha.1-candidate.zip" -Algorithm SHA256
-~~~
-Compare the Hash field with cd32254a1346174f10d8397abb47e754583794f65bdc930b8aeb0408690a6b20.
-A matching checksum confirms the file matches that published digest; it does
-not establish publisher identity or prove absence of malware.
-[Microsoft Get-FileHash documentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-7.5)
+```powershell
+Get-FileHash -LiteralPath '.\AimCoach-Windows-x64-0.1.0-alpha.6-owner-preview.zip' -Algorithm SHA256
+```
 
-**Can every Windows PC run it?** No universal compatibility claim is made. Only
-the specified Windows 11 Pro x64 acceptance host was verified. Other systems,
-hardware and sustained performance remain unverified.
+Compare `Hash` with the [release SHA-256 checksum](https://github.com/codestdoufu/aimcoach-desktop-downloads/releases/download/v0.1.0-alpha.6-owner-preview/SHA256SUMS.txt). The checksum identifies the release bytes. Windows publisher verification is separate.
 
-**Where can I report a problem?** Use this repository's Issues. Include the
-candidate version, Windows version and reproducible steps. Do not post personal
-JSON/CSV recordings, private information or unredacted screenshots.
+**Which Windows computers were tested?** The standalone EXE was tested on one Windows 11 25H2 x64 computer. Higher display scaling, cross-monitor behavior, and other hardware remain unverified.
+
+**Where can I report a problem?** Use the downloads repository issues. Include the app version, Windows version and steps to reproduce. Keep personal recordings and private information out of public reports.
