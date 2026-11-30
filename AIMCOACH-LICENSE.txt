@@ -1,0 +1,56 @@
+AimCoach Desktop — Public Alpha License
+
+Copyright © 2026 AimCoach rights holder. All rights reserved.
+
+1. Permitted Use
+
+AimCoach Desktop Alpha is provided free of charge under a limited, non-exclusive, non-transferable license.
+
+Users may:
+
+- Download the application from official AimCoach distribution channels.
+- Install, extract and run the application on their own computers.
+- Use the application for personal aim training, evaluation and educational purposes.
+- Retain personal backup copies.
+- Record, stream, publish and monetize gameplay footage, tutorials and reviews of the application.
+- Share links to official AimCoach downloads.
+
+2. Distribution Restrictions
+
+Unless separately authorized in writing by the AimCoach rights holder, users may not:
+
+- Redistribute or independently host the proprietary AimCoach application binary.
+- Sell, rent, sublicense or commercially repackage the application.
+- Distribute modified versions of the proprietary AimCoach application.
+- Remove proprietary copyright notices or misrepresent the application's ownership.
+- Reverse engineer or decompile proprietary application components, except where expressly permitted by applicable law.
+
+3. Ownership and Third-Party Components
+
+AimCoach's proprietary application code, branding and original assets remain the property of their respective rights holders.
+
+Public binary availability does not grant an open-source license to proprietary AimCoach application code.
+
+Godot and other third-party components remain governed by their respective licenses. Nothing in these terms restricts rights independently granted under those licenses or applicable law.
+
+Required third-party notices must be preserved.
+
+4. Alpha Software Disclaimer
+
+AimCoach Desktop is experimental, pre-release Alpha software.
+
+The application may contain bugs, compatibility limitations, incomplete features and performance issues.
+
+To the maximum extent permitted by applicable law, the application is provided AS IS, without warranties of any kind, whether express or implied.
+
+No improvement in aiming ability or performance in other games is guaranteed.
+
+To the maximum extent permitted by applicable law, the rights holder is not liable for damages arising from the use of, or inability to use, the application.
+
+Nothing in these terms excludes rights or liabilities that cannot lawfully be excluded.
+
+5. Future Versions
+
+Free availability of this Alpha does not guarantee that future versions, services or features will remain free.
+
+Future versions may be distributed under different terms.
